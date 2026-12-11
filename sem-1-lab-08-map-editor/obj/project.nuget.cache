@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "f+K07Jds2YY=",
+  "success": true,
+  "projectFilePath": "/home/lisa/Desktop/CsLabs-simple/sem-1-lab-08-map-editor/sem-1-lab-08-map-editor.csproj",
+  "expectedPackageFiles": [
+    "/home/lisa/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.14/microsoft.aspnetcore.app.ref.10.0.14.nupkg.sha512"
+  ],
+  "logs": []
+}
