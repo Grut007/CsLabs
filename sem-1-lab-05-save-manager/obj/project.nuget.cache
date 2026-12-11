@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "u5V3y1R63Rc=",
+  "success": true,
+  "projectFilePath": "/home/lisa/Desktop/CsLabs-simple/sem-1-lab-05-save-manager/sem-1-lab-05-save-manager.csproj",
+  "expectedPackageFiles": [
+    "/home/lisa/.nuget/packages/newtonsoft.json/13.0.3/newtonsoft.json.13.0.3.nupkg.sha512",
+    "/home/lisa/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.14/microsoft.aspnetcore.app.ref.10.0.14.nupkg.sha512"
+  ],
+  "logs": []
+}
