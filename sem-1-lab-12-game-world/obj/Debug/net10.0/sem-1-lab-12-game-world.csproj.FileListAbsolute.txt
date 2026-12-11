@@ -1,0 +1,16 @@
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-12-game-world/bin/Debug/net10.0/interactions.txt
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-12-game-world/bin/Debug/net10.0/world.txt
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-12-game-world/bin/Debug/net10.0/sem-1-lab-12-game-world
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-12-game-world/bin/Debug/net10.0/sem-1-lab-12-game-world.deps.json
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-12-game-world/bin/Debug/net10.0/sem-1-lab-12-game-world.runtimeconfig.json
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-12-game-world/bin/Debug/net10.0/sem-1-lab-12-game-world.dll
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-12-game-world/bin/Debug/net10.0/sem-1-lab-12-game-world.pdb
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-12-game-world/obj/Debug/net10.0/sem-1-lab-12-game-world.GeneratedMSBuildEditorConfig.editorconfig
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-12-game-world/obj/Debug/net10.0/sem-1-lab-12-game-world.AssemblyInfoInputs.cache
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-12-game-world/obj/Debug/net10.0/sem-1-lab-12-game-world.AssemblyInfo.cs
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-12-game-world/obj/Debug/net10.0/sem-1-lab-12-game-world.csproj.CoreCompileInputs.cache
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-12-game-world/obj/Debug/net10.0/sem-1-lab-12-game-world.dll
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-12-game-world/obj/Debug/net10.0/refint/sem-1-lab-12-game-world.dll
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-12-game-world/obj/Debug/net10.0/sem-1-lab-12-game-world.pdb
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-12-game-world/obj/Debug/net10.0/sem-1-lab-12-game-world.genruntimeconfig.cache
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-12-game-world/obj/Debug/net10.0/ref/sem-1-lab-12-game-world.dll
