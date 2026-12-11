@@ -1,0 +1,15 @@
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-04-event-log/bin/Debug/net10.0/event_server.log
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-04-event-log/bin/Debug/net10.0/sem-1-lab-04-event-log
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-04-event-log/bin/Debug/net10.0/sem-1-lab-04-event-log.deps.json
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-04-event-log/bin/Debug/net10.0/sem-1-lab-04-event-log.runtimeconfig.json
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-04-event-log/bin/Debug/net10.0/sem-1-lab-04-event-log.dll
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-04-event-log/bin/Debug/net10.0/sem-1-lab-04-event-log.pdb
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-04-event-log/obj/Debug/net10.0/sem-1-lab-04-event-log.GeneratedMSBuildEditorConfig.editorconfig
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-04-event-log/obj/Debug/net10.0/sem-1-lab-04-event-log.AssemblyInfoInputs.cache
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-04-event-log/obj/Debug/net10.0/sem-1-lab-04-event-log.AssemblyInfo.cs
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-04-event-log/obj/Debug/net10.0/sem-1-lab-04-event-log.csproj.CoreCompileInputs.cache
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-04-event-log/obj/Debug/net10.0/sem-1-lab-04-event-log.dll
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-04-event-log/obj/Debug/net10.0/refint/sem-1-lab-04-event-log.dll
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-04-event-log/obj/Debug/net10.0/sem-1-lab-04-event-log.pdb
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-04-event-log/obj/Debug/net10.0/sem-1-lab-04-event-log.genruntimeconfig.cache
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-04-event-log/obj/Debug/net10.0/ref/sem-1-lab-04-event-log.dll

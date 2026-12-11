@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "oyzkmgYZfck=",
+  "success": true,
+  "projectFilePath": "/home/lisa/Desktop/CsLabs-simple/sem-1-lab-04-event-log/sem-1-lab-04-event-log.csproj",
+  "expectedPackageFiles": [
+    "/home/lisa/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.14/microsoft.aspnetcore.app.ref.10.0.14.nupkg.sha512"
+  ],
+  "logs": []
+}
