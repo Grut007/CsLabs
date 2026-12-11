@@ -1,0 +1,14 @@
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-02-server-config/bin/Release/net10.0/sem-1-lab-02-server-config
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-02-server-config/bin/Release/net10.0/sem-1-lab-02-server-config.deps.json
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-02-server-config/bin/Release/net10.0/sem-1-lab-02-server-config.runtimeconfig.json
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-02-server-config/bin/Release/net10.0/sem-1-lab-02-server-config.dll
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-02-server-config/bin/Release/net10.0/sem-1-lab-02-server-config.pdb
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-02-server-config/obj/Release/net10.0/sem-1-lab-02-server-config.GeneratedMSBuildEditorConfig.editorconfig
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-02-server-config/obj/Release/net10.0/sem-1-lab-02-server-config.AssemblyInfoInputs.cache
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-02-server-config/obj/Release/net10.0/sem-1-lab-02-server-config.AssemblyInfo.cs
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-02-server-config/obj/Release/net10.0/sem-1-lab-02-server-config.csproj.CoreCompileInputs.cache
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-02-server-config/obj/Release/net10.0/sem-1-lab-02-server-config.dll
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-02-server-config/obj/Release/net10.0/refint/sem-1-lab-02-server-config.dll
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-02-server-config/obj/Release/net10.0/sem-1-lab-02-server-config.pdb
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-02-server-config/obj/Release/net10.0/sem-1-lab-02-server-config.genruntimeconfig.cache
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-02-server-config/obj/Release/net10.0/ref/sem-1-lab-02-server-config.dll
