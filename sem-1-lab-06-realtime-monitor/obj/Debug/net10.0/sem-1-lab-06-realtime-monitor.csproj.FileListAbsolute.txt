@@ -1,0 +1,15 @@
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-06-realtime-monitor/bin/Debug/net10.0/measurements.txt
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-06-realtime-monitor/bin/Debug/net10.0/sem-1-lab-06-realtime-monitor
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-06-realtime-monitor/bin/Debug/net10.0/sem-1-lab-06-realtime-monitor.deps.json
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-06-realtime-monitor/bin/Debug/net10.0/sem-1-lab-06-realtime-monitor.runtimeconfig.json
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-06-realtime-monitor/bin/Debug/net10.0/sem-1-lab-06-realtime-monitor.dll
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-06-realtime-monitor/bin/Debug/net10.0/sem-1-lab-06-realtime-monitor.pdb
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-06-realtime-monitor/obj/Debug/net10.0/sem-1-lab-06-realtime-monitor.GeneratedMSBuildEditorConfig.editorconfig
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-06-realtime-monitor/obj/Debug/net10.0/sem-1-lab-06-realtime-monitor.AssemblyInfoInputs.cache
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-06-realtime-monitor/obj/Debug/net10.0/sem-1-lab-06-realtime-monitor.AssemblyInfo.cs
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-06-realtime-monitor/obj/Debug/net10.0/sem-1-lab-06-realtime-monitor.csproj.CoreCompileInputs.cache
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-06-realtime-monitor/obj/Debug/net10.0/sem-1-lab-06-realtime-monitor.dll
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-06-realtime-monitor/obj/Debug/net10.0/refint/sem-1-lab-06-realtime-monitor.dll
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-06-realtime-monitor/obj/Debug/net10.0/sem-1-lab-06-realtime-monitor.pdb
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-06-realtime-monitor/obj/Debug/net10.0/sem-1-lab-06-realtime-monitor.genruntimeconfig.cache
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-06-realtime-monitor/obj/Debug/net10.0/ref/sem-1-lab-06-realtime-monitor.dll
