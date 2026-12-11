@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "aZfmF3rvXrU=",
+  "success": true,
+  "projectFilePath": "/home/lisa/Desktop/CsLabs-simple/sem-1-lab-07-directory-tree/sem-1-lab-07-directory-tree.csproj",
+  "expectedPackageFiles": [
+    "/home/lisa/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.14/microsoft.aspnetcore.app.ref.10.0.14.nupkg.sha512"
+  ],
+  "logs": []
+}
