@@ -1,0 +1,15 @@
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-09-rpg-character/bin/Debug/net10.0/character.txt
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-09-rpg-character/bin/Debug/net10.0/sem-1-lab-09-rpg-character
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-09-rpg-character/bin/Debug/net10.0/sem-1-lab-09-rpg-character.deps.json
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-09-rpg-character/bin/Debug/net10.0/sem-1-lab-09-rpg-character.runtimeconfig.json
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-09-rpg-character/bin/Debug/net10.0/sem-1-lab-09-rpg-character.dll
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-09-rpg-character/bin/Debug/net10.0/sem-1-lab-09-rpg-character.pdb
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-09-rpg-character/obj/Debug/net10.0/sem-1-lab-09-rpg-character.GeneratedMSBuildEditorConfig.editorconfig
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-09-rpg-character/obj/Debug/net10.0/sem-1-lab-09-rpg-character.AssemblyInfoInputs.cache
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-09-rpg-character/obj/Debug/net10.0/sem-1-lab-09-rpg-character.AssemblyInfo.cs
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-09-rpg-character/obj/Debug/net10.0/sem-1-lab-09-rpg-character.csproj.CoreCompileInputs.cache
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-09-rpg-character/obj/Debug/net10.0/sem-1-lab-09-rpg-character.dll
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-09-rpg-character/obj/Debug/net10.0/refint/sem-1-lab-09-rpg-character.dll
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-09-rpg-character/obj/Debug/net10.0/sem-1-lab-09-rpg-character.pdb
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-09-rpg-character/obj/Debug/net10.0/sem-1-lab-09-rpg-character.genruntimeconfig.cache
+/home/lisa/Desktop/CsLabs-simple/sem-1-lab-09-rpg-character/obj/Debug/net10.0/ref/sem-1-lab-09-rpg-character.dll
