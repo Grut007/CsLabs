@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "J+SUOS5LpvM=",
+  "success": true,
+  "projectFilePath": "/home/lisa/Desktop/CsLabs-simple/sem-1-lab-01-server-monitoring/sem-1-lab-01-server-monitoring.csproj",
+  "expectedPackageFiles": [
+    "/home/lisa/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.14/microsoft.aspnetcore.app.ref.10.0.14.nupkg.sha512"
+  ],
+  "logs": []
+}
